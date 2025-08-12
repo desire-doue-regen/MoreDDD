@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoreDDD</title>
+    <link rel="stylesheet" href="Untitled-2.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>MoreDDD</h1>
+        </header>
+        
+<nav class="main-nav">
+    <button class="nav-btn active" data-section="about">About the Video</button>
+    <a href="challenges.html" class="nav-btn">Challenges</a>
+    <a href="requirments.html" class="nav-btn">Requirements</a>
+</nav>
+        
+        <main>
+ <section id="about" class="content-section active">
+    <h2>About the Video</h2>
+    <div class="video-container">
+        <!-- YouTube Video Embed -->
+        <iframe width="100%" height="400" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <div class="description">
+        <h3>Video Description</h3>
+        <p>This is where you'll add information about the video content, its purpose, and key takeaways.</p>
+    </div>
+</section>           
+            <section id="challenges" class="content-section">
+                <h2>Challenges</h2>
+                <div class="challenge-list">
+                    <div class="challenge-item">
+                        <h3>Challenge 1</h3>
+                        <p>Description of the first challenge.</p>
+                    </div>
+                    <div class="challenge-item">
+                        <h3>Challenge 2</h3>
+                        <p>Description of the second challenge.</p>
+                    </div>
+                    <!-- More challenges can be added here -->
+                </div>
+                <button id="add-challenge" class="add-btn">+ Add Challenge</button>
+            </section>
+            
+            <section id="requirements" class="content-section">
+                <h2>Requirements</h2>
+                <div class="requirements-list">
+                    <div class="requirement-item">
+                        <input type="checkbox" id="req1">
+                        <label for="req1">Requirement 1</label>
+                    </div>
+                    <div class="requirement-item">
+                        <input type="checkbox" id="req2">
+                        <label for="req2">Requirement 2</label>
+                    </div>
+                    <!-- More requirements can be added here -->
+                </div>
+                <button id="add-requirement" class="add-btn">+ Add Requirement</button>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
